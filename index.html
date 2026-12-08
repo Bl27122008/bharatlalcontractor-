@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#14263f">
+  <title>BHARAT LAL CONTRACTOR | Sanjeev Kumar</title>
+  <meta name="description" content="BHARAT LAL CONTRACTOR - House Construction, 3D Designing, Interior Design, Renovation and Civil Work in Anuppur, Madhya Pradesh.">
+  <style>
+    :root{--navy:#14263f;--blue:#203c5b;--gold:#e9bd70;--cream:#f7f5f0;--ink:#1d2938;--muted:#6c7888;--green:#168b58}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}
+    a{text-decoration:none;color:inherit}button,input,select,textarea{font:inherit}
+    .top{height:74px;padding:0 6%;display:flex;align-items:center;justify-content:space-between;background:white;position:sticky;top:0;z-index:10;box-shadow:0 3px 18px #14263f12}
+    .brand{display:flex;gap:10px;align-items:center;color:var(--navy);font-weight:900;letter-spacing:1px}.logo{width:43px;height:43px;border-radius:10px;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-family:Georgia,serif;font-size:20px}.brand small{display:block;font-size:10px;letter-spacing:3px;margin-top:3px}
+    nav{display:flex;gap:25px;align-items:center;font-size:13px;font-weight:bold}nav a:hover{color:#a8752c}.menu{display:none;background:none;border:0;font-size:27px;color:var(--navy)}
+    .hero{padding:75px 7%;min-height:570px;background:linear-gradient(120deg,#14263f,#294968);color:#fff;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:35px}
+    .tag{color:var(--gold);font-size:11px;font-weight:bold;letter-spacing:3px}.hero h1{font:600 clamp(39px,6vw,67px)/1.08 Georgia,serif;margin:22px 0}.hero h1 em{color:var(--gold)}.hero p{color:#d8e0e8;line-height:1.8;max-width:490px;font-size:15px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:15px 20px;border-radius:5px;border:0;font-size:13px;font-weight:bold;cursor:pointer;text-align:center}.gold{background:var(--gold);color:var(--navy)}.outline{border:1px solid #ffffff99;color:white}.dark{background:var(--navy);color:white}.green{background:var(--green);color:white}
+    .house-art{height:350px;position:relative;display:flex;align-items:end;justify-content:center;background:radial-gradient(ellipse,#8da5b45c,transparent 65%);overflow:hidden}.sun{position:absolute;right:13%;top:5%;height:95px;width:95px;border-radius:50%;background:#e9bd7045}
+    .house{position:relative;width:78%;height:255px}.roof{position:absolute;top:0;left:-5%;width:110%;height:83px;background:#c0cbd0;clip-path:polygon(0 100%,50% 0,100% 100%)}.walls{position:absolute;bottom:22px;width:100%;height:190px;background:linear-gradient(90deg,#d8d9d3,#fff 52%,#c4d0d5);box-shadow:18px 18px 0 #0b1c30}.win{position:absolute;top:36px;width:58px;height:70px;background:linear-gradient(135deg,#294b66,#8aa8b8);border:7px solid #f4f0e6}.w1{left:12%}.w2{right:12%}.door{position:absolute;bottom:0;left:43%;height:115px;width:62px;background:#765b45;border:6px solid #f4f0e6}.balcony{position:absolute;top:126px;left:7%;width:86%;height:9px;background:#8b9ba5}.art-label{position:absolute;bottom:0;right:0;color:#e9bd70;font-size:11px;letter-spacing:2px}
+    .strip{background:var(--cream);padding:25px 7%;display:flex;justify-content:center;gap:8%;flex-wrap:wrap;color:var(--navy);font-size:13px;font-weight:bold}.strip b{color:#a8752c;font:24px Georgia;margin-right:9px}
+    section.content{padding:85px 7%}.kicker{font-size:11px;letter-spacing:3px;color:#ad7b34;font-weight:bold}.heading{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:end;margin:15px 0 38px}.heading h2{font:600 clamp(32px,4vw,48px)/1.15 Georgia,serif;color:var(--navy);margin:0}.heading h2 em{color:#ad7b34}.heading p{color:var(--muted);font-size:14px;line-height:1.8;margin:0}
+    .owner{border:1px solid #e5e9ed;border-radius:9px;padding:20px;display:flex;gap:16px;align-items:center;max-width:650px}.avatar{height:55px;width:55px;flex-shrink:0;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:var(--gold);font:22px Georgia}.owner small{color:var(--muted);font-weight:bold;letter-spacing:2px}.owner h3{margin:5px 0;color:var(--navy)}.owner p{margin:0;color:var(--muted);font-size:11px}.owner a{margin-left:auto;color:#ad7b34;font-size:12px;font-weight:bold}
+    #services{background:#f6f8fa}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{background:white;border:1px solid #e9edf0;border-radius:8px;padding:25px;min-height:175px;box-shadow:0 4px 18px #14263f05}.ico{height:42px;width:42px;border-radius:50%;background:#f8f0e1;color:#a8752c;display:grid;place-items:center;font-size:24px}.card h3{font-size:16px;color:var(--navy);margin:16px 0 8px}.card p{font-size:12px;line-height:1.7;color:var(--muted);margin:0}
+    #gallery{background:var(--navy);color:white}#gallery .heading h2{color:white}#gallery .heading p{color:#cbd5df}.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.sample{min-height:230px;border-radius:8px;padding:20px;display:flex;flex-direction:column;justify-content:end;background:linear-gradient(145deg,#7895a4,#203b55);position:relative;overflow:hidden}.sample:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#08182bdc,transparent 70%)}.sample:after{content:"";position:absolute;left:18%;top:18%;width:64%;height:48%;border:8px solid #e9e3d8;border-bottom:0}.sample:nth-child(2){background:linear-gradient(145deg,#b6a18a,#536b75)}.sample:nth-child(3){background:linear-gradient(145deg,#aab9b1,#42596a)}.sample span,.sample b{z-index:1;position:relative}.sample span{font-size:10px;letter-spacing:2px;color:var(--gold)}.sample b{font:22px Georgia;margin-top:7px}.note{font-size:10px;color:#b7c3ce;margin-top:13px}
+    .contact{display:grid;grid-template-columns:1.15fr .85fr;gap:25px;align-items:start}.form{background:#f6f8fa;padding:25px;border-radius:8px;display:grid;gap:14px}.form label{font-size:12px;font-weight:bold;color:var(--navy);display:grid;gap:7px}.form input,.form select,.form textarea{width:100%;padding:13px;border:1px solid #dce2e8;border-radius:5px;background:white;font-size:13px}.form input:focus,.form select:focus,.form textarea:focus{outline:2px solid var(--gold)}.hint{font-size:10px;color:var(--muted);margin:0}.contactbox{background:var(--navy);color:white;padding:28px;border-radius:8px}.contactbox .muted{font-size:10px;letter-spacing:2px;color:#b9c6d2}.contactbox h3{font-size:27px;margin:10px 0 20px}.contactbox .btn{width:100%}.phone{text-align:center;color:var(--gold);display:block;margin:14px;font-size:13px;font-weight:bold}.contactbox hr{border:0;border-top:1px solid #ffffff30;margin:25px 0}.contactbox p{font-size:13px;line-height:1.7;color:#e1e7ec}
+    footer{background:#0b1a2c;color:#cbd4dc;padding:30px 7%;display:flex;justify-content:space-between;gap:15px;align-items:center;flex-wrap:wrap;font-size:11px}footer .brand{color:white}.float{position:fixed;right:18px;bottom:18px;width:55px;height:55px;border-radius:50%;background:#168b58;color:white;display:grid;place-items:center;font-size:27px;box-shadow:0 5px 20px #0004;z-index:8}
+    @media(max-width:760px){.top{height:66px;padding:0 5%}.menu{display:block}nav{display:none;position:absolute;top:66px;left:0;right:0;background:white;padding:20px 7%;box-shadow:0 8px 18px #0001;flex-direction:column;align-items:stretch}nav.show{display:flex}nav a{padding:6px}.hero{grid-template-columns:1fr;padding:55px 7% 35px}.house-art{height:270px}.strip{gap:15px}.strip div{font-size:11px}.content{padding:65px 7%!important}.heading{grid-template-columns:1fr;gap:14px}.cards{grid-template-columns:repeat(2,1fr);gap:10px}.card{padding:18px;min-height:180px}.gallery{grid-template-columns:1fr 1fr}.sample:first-child{grid-column:span 2}.contact{grid-template-columns:1fr}.owner{gap:10px;padding:14px}.owner a{font-size:10px}footer{padding:25px 7%;flex-direction:column;align-items:flex-start}}
+    @media(max-width:390px){.cards,.gallery{grid-template-columns:1fr}.sample:first-child{grid-column:auto}.actions .btn{width:100%}}
+  
+    .admin-area{background:#eef2f6;padding:70px 7%}.admin-top{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}.admin-top h2{margin:8px 0;color:var(--navy);font:600 36px Georgia}.admin-panel{background:#fff;border:1px solid #e0e6ec;border-radius:10px;padding:22px;margin-top:22px}.admin-panel h3{color:var(--navy);margin:0 0 15px}.admin-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.admin-panel label{font-size:12px;font-weight:bold;display:grid;gap:7px;color:var(--navy);margin-bottom:12px}.admin-panel input,.admin-panel textarea,.admin-panel select{padding:11px;border:1px solid #d7dfe7;border-radius:5px;width:100%;font-size:13px}.admin-actions{display:flex;gap:10px;flex-wrap:wrap}.admin-btn{padding:10px 15px;border:0;border-radius:5px;background:var(--navy);color:white;font-size:12px;font-weight:bold;cursor:pointer}.admin-btn.secondary{background:#e8edf2;color:var(--navy)}.admin-btn.danger{background:#a73535}.admin-message{font-size:12px;color:#168b58;margin-top:10px}.admin-hidden{display:none!important}.photo-list,.bill-list{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.photo-item,.bill-item{border:1px solid #e1e6eb;border-radius:7px;padding:10px;min-width:0}.photo-item img{width:100%;height:130px;object-fit:cover;border-radius:5px}.photo-item b,.bill-item b{font-size:13px;display:block;margin:6px 0}.bill-item p{font-size:11px;color:var(--muted);margin:4px 0}.invoice-paper{background:white;color:#172638;border:1px solid #d7dfe7;padding:22px;max-width:700px;margin:15px auto}.invoice-paper h2{margin:0;color:#14263f;font:700 24px Georgia}.invoice-head{display:flex;justify-content:space-between;gap:10px;border-bottom:2px solid #14263f;padding-bottom:12px}.invoice-table{width:100%;border-collapse:collapse;margin:20px 0;font-size:13px}.invoice-table th,.invoice-table td{border:1px solid #d8dfe5;padding:9px;text-align:left}.invoice-table th{background:#eef2f6}.invoice-total{text-align:right;font-weight:bold;font-size:18px}.admin-lock{max-width:420px;margin:22px auto;background:#fff;border:1px solid #e0e6ec;border-radius:10px;padding:24px}.admin-lock input{width:100%;padding:13px;border:1px solid #d7dfe7;border-radius:5px;margin:10px 0}.admin-warning{background:#fff5dc;border-left:4px solid #d49a31;padding:12px;font-size:12px;color:#634b20;line-height:1.6;margin:12px 0}
+    @media(max-width:760px){.admin-area{padding:55px 6%}.admin-grid{grid-template-columns:1fr}.photo-list,.bill-list{grid-template-columns:repeat(2,1fr)}.admin-panel{padding:16px}.admin-top h2{font-size:29px}.invoice-paper{padding:12px}}
+
+  
+    @media print{
+      body *{visibility:hidden!important}
+      #invoiceOutput,#invoiceOutput *{visibility:visible!important}
+      #invoiceOutput{display:block!important;position:absolute;left:0;top:0;width:100%}
+      #invoiceOutput .admin-btn{display:none!important}
+      .invoice-paper{border:0;max-width:none}
+    }
+
+  </style>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#home"><span class="logo">BL</span><span>BHARAT LAL<small>CONTRACTOR</small></span></a>
+    <button class="menu" id="menu" aria-label="Menu">☰</button>
+    <nav id="nav"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a><a href="#admin">Admin</a></nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div>
+        <div class="tag">ANUPPUR • MADHYA PRADESH</div>
+        <h1>Build Your Dream.<br><em>We Build It Better.</em></h1>
+        <p>आपके सपनों के घर और निर्माण कार्य के लिए भरोसेमंद संपर्क। House Construction, 3D Designing, Interior और Renovation सेवाओं के लिए हमसे बात करें।</p>
+        <div class="actions"><a class="btn gold" href="#contact">Get Enquiry</a><a class="btn outline" href="tel:+917067539621">Call 7067539621</a></div>
+      </div>
+      <div class="house-art"><div class="sun"></div><div class="house"><div class="roof"></div><div class="walls"><div class="win w1"></div><div class="win w2"></div><div class="balcony"></div><div class="door"></div></div></div><div class="art-label">PLAN • DESIGN • BUILD</div></div>
+    </section>
+
+    <div class="strip"><div><b>01</b> Personal Attention</div><div><b>02</b> Clear Communication</div><div><b>03</b> Quality Focus</div></div>
+
+    <section class="content" id="about">
+      <div class="kicker">WHO WE ARE</div>
+      <div class="heading"><h2>Building trust,<br><em>one project at a time.</em></h2><p>हम आपके निर्माण और डिजाइन से जुड़े विचारों को समझकर आगे की योजना बनाने में मदद करते हैं। अपने प्रोजेक्ट की जानकारी देने के लिए संपर्क करें।</p></div>
+      <div class="owner"><div class="avatar">SK</div><div><small>BUSINESS CONTACT</small><h3>Sanjeev Kumar</h3><p>BHARAT LAL CONTRACTOR</p></div><a href="tel:+917067539621">CONTACT →</a></div>
+    </section>
+
+    <section class="content" id="services">
+      <div class="kicker">OUR SERVICES</div>
+      <div class="heading"><h2>Services for<br><em>your project.</em></h2><p>अपनी जरूरत के अनुसार सेवा चुनें और कीमत, उपलब्धता तथा काम की जानकारी के लिए संपर्क करें।</p></div>
+      <div class="cards">
+        <article class="card"><div class="ico">⌂</div><h3>House Construction</h3><p>नए घर के निर्माण से जुड़ी योजना और कार्य पर चर्चा।</p></article>
+        <article class="card"><div class="ico">▧</div><h3>3D Designing</h3><p>आपके घर के लिए 3D डिजाइन और विजुअल कॉन्सेप्ट।</p></article>
+        <article class="card"><div class="ico">✧</div><h3>Interior Design</h3><p>घर के अंदरूनी हिस्सों के लिए डिजाइन आइडिया।</p></article>
+        <article class="card"><div class="ico">↻</div><h3>Renovation</h3><p>पुराने घर या जगह को नया रूप देने का काम।</p></article>
+        <article class="card"><div class="ico">▥</div><h3>Civil Contractor</h3><p>सिविल निर्माण कार्य की जरूरतों पर चर्चा।</p></article>
+        <article class="card"><div class="ico">▦</div><h3>Building Material</h3><p>निर्माण सामग्री की जरूरत और उपलब्धता की जानकारी।</p></article>
+      </div>
+    </section>
+
+    <section class="content" id="gallery">
+      <div class="kicker">DESIGN INSPIRATION</div>
+      <div class="heading"><h2>Ideas for your<br><em>next space.</em></h2><p>ये नमूना डिजाइन कार्ड हैं। अपने प्लॉट और बजट के अनुसार डिजाइन पर चर्चा करने के लिए संपर्क करें।</p></div>
+      <div class="gallery"><div class="sample"><span>01 / RESIDENTIAL</span><b>Modern Home</b></div><div class="sample"><span>02 / INTERIOR</span><b>Living Space</b></div><div class="sample"><span>03 / RENOVATION</span><b>Fresh New Look</b></div></div>
+      <div class="note">नोट: ये केवल डिजाइन प्रेरणा के नमूने हैं, पूरे किए गए प्रोजेक्ट का दावा नहीं हैं।</div>
+    </section>
+
+    <section class="content" id="contact">
+      <div class="kicker">LET'S TALK</div>
+      <div class="heading"><h2>Have a project<br><em>in mind?</em></h2><p>फॉर्म भरें। आपकी जानकारी WhatsApp संदेश में खुलेगी। भेजने से पहले संदेश जांच लें।</p></div>
+      <div class="contact">
+        <form class="form" id="enquiry">
+          <label>आपका नाम<input id="cname" required placeholder="अपना नाम लिखें"></label>
+          <label>मोबाइल नंबर<input id="cphone" required inputmode="tel" placeholder="अपना मोबाइल नंबर लिखें"></label>
+          <label>कौन-सी सेवा चाहिए?
+            <select id="cservice" required><option value="">सेवा चुनें</option><option>House Construction</option><option>3D Designing</option><option>Interior Design</option><option>Renovation</option><option>Civil Contractor</option><option>Building Material</option><option>Other</option></select>
+          </label>
+          <label>काम की जानकारी<textarea id="cdetails" rows="4" placeholder="अपने प्रोजेक्ट की जानकारी लिखें"></textarea></label>
+          <button class="btn dark" type="submit">WhatsApp पर Enquiry भेजें ↗</button>
+          <p class="hint">WhatsApp खुलेगा। वहां Send बटन दबाकर संदेश भेजें।</p>
+        </form>
+        <aside class="contactbox"><div class="muted">CALL / WHATSAPP</div><h3>7067539621</h3><a class="btn green" href="https://wa.me/917067539621" target="_blank" rel="noopener">Chat on WhatsApp</a><a class="phone" href="tel:+917067539621">Call Now</a><hr><div class="muted">SERVICE LOCATION</div><p>⌖ &nbsp; Anuppur, Madhya Pradesh, India</p><p>साइट विजिट और सेवा की उपलब्धता जानने के लिए पहले फोन करें।</p></aside>
+      </div>
+    </section>
+
+    <section class="admin-area" id="admin">
+      <div class="admin-top"><div><div class="kicker">BUSINESS MANAGEMENT</div><h2>Admin Dashboard</h2><p style="color:var(--muted);font-size:13px">Manage project photos and prepare customer bills from this device.</p></div><span class="tag">OWNER: SANJEEV KUMAR</span></div>
+      <div class="admin-warning"><b>Demo security notice:</b> यह Admin PIN केवल इस browser में सामान्य access रोकता है। यह असली secure login नहीं है। वेबसाइट की HTML/JavaScript public होती है, इसलिए संवेदनशील ग्राहक डेटा या payment details यहां न रखें। असली multi-device login के लिए secure backend चाहिए।</div>
+      <div class="admin-lock" id="adminLogin">
+        <h3 style="color:var(--navy);margin-top:0">Admin Login</h3>
+        <p style="font-size:12px;color:var(--muted)">पहली बार का Demo PIN: <b>1234</b>. Login के बाद इसे बदलें।</p>
+        <input id="adminPin" type="password" inputmode="numeric" placeholder="Enter Admin PIN">
+        <button class="btn dark" id="loginBtn" type="button" style="width:100%">Login</button>
+        <p id="loginError" class="hint"></p>
+      </div>
+
+      <div id="adminDashboard" class="admin-hidden">
+        <div class="admin-actions" style="margin:16px 0"><button class="admin-btn secondary" id="logoutBtn">Logout</button><button class="admin-btn secondary" id="changePinBtn">Change PIN</button><button class="admin-btn secondary" id="exportDataBtn">Export business data</button></div>
+        <div class="admin-grid">
+          <div class="admin-panel">
+            <h3>1. Project Photo Upload</h3>
+            <label>Project title<input id="photoTitle" placeholder="e.g. Modern house design"></label>
+            <label>Select photo<input id="photoFile" type="file" accept="image/*"></label>
+            <button class="admin-btn" id="savePhotoBtn" type="button">Save Photo</button>
+            <p class="hint">Photo इस browser/device में save होगी। बड़े फोटो से storage भर सकता है।</p>
+            <div id="adminPhotoList" class="photo-list"></div>
+          </div>
+          <div class="admin-panel">
+            <h3>2. Create Customer Bill</h3>
+            <label>Customer name<input id="billCustomer" placeholder="Customer name"></label>
+            <label>Customer mobile<input id="billPhone" inputmode="tel" placeholder="Mobile number"></label>
+            <label>Work / Description<input id="billWork" placeholder="e.g. House construction work"></label>
+            <label>Amount (₹)<input id="billAmount" type="number" min="0" step="0.01" placeholder="Amount"></label>
+            <label>Advance paid (₹)<input id="billAdvance" type="number" min="0" step="0.01" value="0"></label>
+            <label>Bill date<input id="billDate" type="date"></label>
+            <button class="admin-btn" id="createBillBtn" type="button">Create Bill</button>
+            <p id="billStatus" class="admin-message"></p>
+          </div>
+        </div>
+        <div class="admin-panel">
+          <h3>3. Saved Bills</h3>
+          <div id="billList" class="bill-list"></div>
+        </div>
+        <div class="admin-panel">
+          <h3>4. Business Data Backup</h3>
+          <p class="hint">Backup file में इस browser में save की गई bill entries और photo records शामिल होंगे। इसे सुरक्षित जगह रखें।</p>
+          <div class="admin-actions"><button class="admin-btn secondary" id="printLastBillBtn">Print last bill</button><button class="admin-btn danger" id="clearBillsBtn">Delete all saved bills</button></div>
+        </div>
+      </div>
+      <div id="invoiceOutput" class="admin-hidden"></div>
+    </section>
+
+  </main>
+  <footer><a class="brand" href="#home"><span class="logo">BL</span><span>BHARAT LAL<small>CONTRACTOR</small></span></a><span>Build • Design • Renovate</span><span>© <span id="year"></span> BHARAT LAL CONTRACTOR</span></footer>
+  <a class="float" href="https://wa.me/917067539621" target="_blank" rel="noopener" aria-label="WhatsApp">☏</a>
+
+  <script>
+    const menuButton=document.getElementById('menu');
+    const nav=document.getElementById('nav');
+    menuButton.addEventListener('click',()=>{nav.classList.toggle('show');menuButton.textContent=nav.classList.contains('show')?'✕':'☰';});
+    nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('show');menuButton.textContent='☰';}));
+    document.getElementById('year').textContent=new Date().getFullYear();
+    document.getElementById('enquiry').addEventListener('submit',function(e){
+      e.preventDefault();
+      const name=document.getElementById('cname').value.trim();
+      const phone=document.getElementById('cphone').value.trim();
+      const service=document.getElementById('cservice').value;
+      const details=document.getElementById('cdetails').value.trim();
+      if(!name||!phone||!service){alert('कृपया नाम, मोबाइल नंबर और सेवा भरें।');return;}
+      const msg='नमस्ते BHARAT LAL CONTRACTOR,\nमुझे आपके काम के बारे में जानकारी चाहिए।\nनाम: '+name+'\nमोबाइल: '+phone+'\nसेवा: '+service+'\nकाम की जानकारी: '+(details||'नहीं दी गई')+'\nस्थान: Anuppur, Madhya Pradesh';
+      window.location.href='https://wa.me/917067539621?text='+encodeURIComponent(msg);
+    });
+
+    // Local demo admin tools. Data stays in this browser using localStorage.
+    const ADMIN_DEFAULT_PIN = "1234";
+    const STORE = {
+      pin: "blc_admin_pin_v1",
+      photos: "blc_project_photos_v1",
+      bills: "blc_customer_bills_v1"
+    };
+    const getStore = (key, fallback) => {
+      try { return JSON.parse(localStorage.getItem(key) || JSON.stringify(fallback)); }
+      catch (_) { return fallback; }
+    };
+    const setStore = (key, value) => localStorage.setItem(key, JSON.stringify(value));
+    if (!localStorage.getItem(STORE.pin)) localStorage.setItem(STORE.pin, ADMIN_DEFAULT_PIN);
+    const byId = id => document.getElementById(id);
+    let isAdmin = false;
+    let lastBillId = null;
+
+    byId("loginBtn").addEventListener("click", () => {
+      const entered = byId("adminPin").value;
+      if (entered === localStorage.getItem(STORE.pin)) {
+        isAdmin = true;
+        byId("adminLogin").classList.add("admin-hidden");
+        byId("adminDashboard").classList.remove("admin-hidden");
+        byId("loginError").textContent = "";
+        renderPhotos(); renderBills();
+      } else {
+        byId("loginError").textContent = "गलत PIN. कृपया फिर कोशिश करें।";
+      }
+    });
+    byId("adminPin").addEventListener("keydown", e => { if (e.key === "Enter") byId("loginBtn").click(); });
+    byId("logoutBtn").addEventListener("click", () => {
+      isAdmin = false; byId("adminDashboard").classList.add("admin-hidden");
+      byId("adminLogin").classList.remove("admin-hidden"); byId("adminPin").value = "";
+    });
+    byId("changePinBtn").addEventListener("click", () => {
+      const oldPin = prompt("Current PIN:");
+      if (oldPin !== localStorage.getItem(STORE.pin)) { alert("Current PIN गलत है।"); return; }
+      const nextPin = prompt("New PIN (कम से कम 4 अंक):");
+      if (!nextPin || nextPin.length < 4) { alert("PIN कम से कम 4 characters का होना चाहिए।"); return; }
+      localStorage.setItem(STORE.pin, nextPin);
+      alert("इस browser में नया PIN save हो गया।");
+    });
+
+    byId("savePhotoBtn").addEventListener("click", () => {
+      if (!isAdmin) return;
+      const file = byId("photoFile").files[0];
+      const title = byId("photoTitle").value.trim();
+      if (!file || !title) { alert("Photo और project title दोनों चुनें।"); return; }
+      if (!file.type.startsWith("image/")) { alert("कृपया image file चुनें।"); return; }
+      if (file.size > 1200000) { alert("यह फोटो 1.2 MB से बड़ी है। कृपया छोटी photo चुनें।"); return; }
+      const reader = new FileReader();
+      reader.onload = () => {
+        const photos = getStore(STORE.photos, []);
+        photos.unshift({id: Date.now(), title, data: reader.result});
+        try { setStore(STORE.photos, photos); renderPhotos(); byId("photoTitle").value = ""; byId("photoFile").value = ""; }
+        catch (err) { alert("Browser storage भर गया है। कुछ पुरानी photos हटाएँ या छोटी photo चुनें।"); }
+      };
+      reader.readAsDataURL(file);
+    });
+
+    function renderPhotos() {
+      const photos = getStore(STORE.photos, []);
+      const host = byId("adminPhotoList");
+      host.innerHTML = "";
+      if (!photos.length) { host.innerHTML = '<p class="hint">अभी कोई project photo upload नहीं है।</p>'; return; }
+      photos.forEach(photo => {
+        const item = document.createElement("div"); item.className = "photo-item";
+        const img = document.createElement("img"); img.src = photo.data; img.alt = photo.title;
+        const title = document.createElement("b"); title.textContent = photo.title;
+        const del = document.createElement("button"); del.className = "admin-btn danger"; del.textContent = "Delete";
+        del.addEventListener("click", () => { setStore(STORE.photos, getStore(STORE.photos, []).filter(p => p.id !== photo.id)); renderPhotos(); });
+        item.append(img, title, del); host.append(item);
+      });
+    }
+
+    function money(n) { return "₹" + Number(n || 0).toLocaleString("en-IN", {minimumFractionDigits:2, maximumFractionDigits:2}); }
+    function createInvoiceMarkup(bill) {
+      const balance = Number(bill.amount) - Number(bill.advance);
+      return `<div class="invoice-paper">
+        <div class="invoice-head"><div><h2>BHARAT LAL CONTRACTOR</h2><p>Anuppur, Madhya Pradesh</p><p>Contact: 7067539621</p></div><div><b>INVOICE</b><p>Bill No: ${bill.id}</p><p>Date: ${bill.date}</p></div></div>
+        <p><b>Customer:</b> ${escapeText(bill.customer)}<br><b>Mobile:</b> ${escapeText(bill.phone)}</p>
+        <table class="invoice-table"><thead><tr><th>Work / Description</th><th>Amount</th></tr></thead><tbody><tr><td>${escapeText(bill.work)}</td><td>${money(bill.amount)}</td></tr></tbody></table>
+        <p style="text-align:right">Total: ${money(bill.amount)}<br>Advance Paid: ${money(bill.advance)}</p>
+        <div class="invoice-total">Balance Due: ${money(balance)}</div>
+        <p style="margin-top:45px">Customer Signature: ____________________</p><p>Authorized Signature: ____________________</p>
+        <p style="font-size:10px;color:#667">This is a locally generated estimate/bill. Confirm tax, terms and final amounts before issuing.</p>
+      </div>`;
+    }
+    function escapeText(value) {
+      return String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    }
+    byId("createBillBtn").addEventListener("click", () => {
+      if (!isAdmin) return;
+      const customer = byId("billCustomer").value.trim();
+      const phone = byId("billPhone").value.trim();
+      const work = byId("billWork").value.trim();
+      const amount = Number(byId("billAmount").value);
+      const advance = Number(byId("billAdvance").value || 0);
+      const date = byId("billDate").value || new Date().toISOString().slice(0,10);
+      if (!customer || !phone || !work || !Number.isFinite(amount) || amount <= 0 || !Number.isFinite(advance) || advance < 0 || advance > amount) {
+        alert("कृपया सही customer details, amount और advance भरें। Advance कुल amount से ज्यादा नहीं हो सकता।"); return;
+      }
+      const bills = getStore(STORE.bills, []);
+      const bill = {id: "BLC-" + Date.now(), customer, phone, work, amount, advance, date};
+      bills.unshift(bill);
+      setStore(STORE.bills, bills);
+      lastBillId = bill.id;
+      byId("billStatus").textContent = "Bill save हो गया। नीचे Print बटन से प्रिंट करें।";
+      renderBills();
+      showInvoice(bill);
+    });
+    function showInvoice(bill) {
+      const out = byId("invoiceOutput");
+      out.innerHTML = createInvoiceMarkup(bill) + '<div style="text-align:center;margin:12px"><button class="admin-btn" onclick="window.print()">Print / Save PDF</button></div>';
+      out.classList.remove("admin-hidden");
+      out.scrollIntoView({behavior:"smooth", block:"start"});
+    }
+    function renderBills() {
+      const bills = getStore(STORE.bills, []);
+      const host = byId("billList"); host.innerHTML = "";
+      if (!bills.length) { host.innerHTML = '<p class="hint">अभी कोई bill save नहीं है।</p>'; return; }
+      bills.forEach(bill => {
+        const item = document.createElement("div"); item.className = "bill-item";
+        const title = document.createElement("b"); title.textContent = bill.customer;
+        const info = document.createElement("p"); info.textContent = bill.id + " • " + bill.date;
+        const total = document.createElement("p"); total.textContent = "Total: " + money(bill.amount) + " | Balance: " + money(bill.amount-bill.advance);
+        const view = document.createElement("button"); view.className = "admin-btn"; view.textContent = "View / Print";
+        view.addEventListener("click", () => { lastBillId = bill.id; showInvoice(bill); });
+        item.append(title, info, total, view); host.append(item);
+      });
+    }
+    byId("printLastBillBtn").addEventListener("click", () => {
+      const bills = getStore(STORE.bills, []);
+      const bill = bills.find(b => b.id === lastBillId) || bills[0];
+      if (!bill) { alert("पहले bill बनाएँ।"); return; }
+      showInvoice(bill);
+    });
+    byId("clearBillsBtn").addEventListener("click", () => {
+      if (confirm("क्या आप इस browser में save सभी bills हटाना चाहते हैं?")) {
+        setStore(STORE.bills, []); lastBillId = null; renderBills(); byId("invoiceOutput").classList.add("admin-hidden");
+      }
+    });
+    byId("exportDataBtn").addEventListener("click", () => {
+      const data = {business:"BHARAT LAL CONTRACTOR", owner:"Sanjeev Kumar", phone:"7067539621", location:"Anuppur, Madhya Pradesh", bills:getStore(STORE.bills, []), photoTitles:getStore(STORE.photos, []).map(p => ({id:p.id,title:p.title}))};
+      const blob = new Blob([JSON.stringify(data,null,2)], {type:"application/json"});
+      const url = URL.createObjectURL(blob); const a = document.createElement("a");
+      a.href=url; a.download="bharat-lal-contractor-backup.json"; a.click(); URL.revokeObjectURL(url);
+    });
+    byId("billDate").value = new Date().toISOString().slice(0,10);
+
+  </script>
+</body>
+</html>
